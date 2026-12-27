@@ -44,4 +44,4 @@ S. Nataj, M. Appel and J. Alexandersen. *arXiv:2601.08979* (2026).
 
 ## PhD thesis
 
-[Topics in quasi-Newton and space-time spectral methods](https://hdl.handle.net/1993/34073), University of Manitoba, 2019. Supervisor — S. H. Lui.
+[Topics in quasi-Newton and space-time spectral methods](https://hdl.handle.net/1993/34073), University of Manitoba, 2019. Supervisor: Prof. S. H. Lui.

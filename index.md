@@ -18,7 +18,7 @@ I received my Ph.D. in Mathematics from the University of Manitoba in 2019. Prio
 - Topology optimization
 
 
-[View my research and publications →](/research/)
+[View my publications →](/research/)
 
 ## Latest News
 
