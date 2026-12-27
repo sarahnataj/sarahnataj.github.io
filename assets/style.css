@@ -1,0 +1,131 @@
+:root {
+  color-scheme: dark;
+  --background: #000;
+  --ink: #e6e6e6;
+  --line: #393939;
+  --serif: Georgia, "Times New Roman", serif;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--background);
+  font: 1.075rem/1.68 "Segoe UI", system-ui, sans-serif;
+}
+.wrap { width: min(1080px, 90%); margin: auto; }
+a { color: #fff; text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.skip { position: absolute; top: -6em; background: var(--background); padding: 8px; }
+.skip:focus { top: 0; }
+svg {
+  width: 1.08em;
+  height: 1.08em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+/* Navigation */
+header { border-bottom: 1px solid var(--line); }
+.bar, nav, nav a { display: flex; align-items: center; }
+.bar { justify-content: space-between; }
+header a { text-decoration: none; }
+.name { font: bold 1.8rem var(--serif); letter-spacing: -.03em; }
+nav { gap: clamp(1.3rem, 3vw, 2.7rem); }
+nav a {
+  font-weight: 500;
+  padding: 1.45rem 0;
+  gap: .28rem;
+  border-bottom: 3px solid transparent;
+}
+nav svg { width: .84em; }
+nav a:hover, nav a[aria-current] {
+  text-decoration: none;
+  border-color: currentColor;
+}
+
+/* Profile */
+.columns {
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  margin-block: 3.25rem 5rem;
+}
+aside { font-size: .96rem; line-height: 1.55; }
+aside img {
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 18%;
+}
+aside h2 { margin: 1.25rem 0 .45rem; font-size: 1.75rem; }
+aside p { margin: .55rem 0; }
+.location, .emails a { display: flex; gap: .5rem; align-items: center; }
+.emails, .profiles { display: grid; gap: .45rem; margin-top: 1.15rem; }
+.profiles { border-top: 1px solid var(--line); padding-top: 1.05rem; justify-items: start; }
+
+/* Page content */
+h1, h2, h3 { color: #fff; font-family: var(--serif); line-height: 1.2; }
+h1 { margin: 0 0 1.2rem; font-size: 2.45rem; letter-spacing: -.025em; }
+main h2 {
+  margin: 2.1rem 0 1rem;
+  padding-bottom: .48rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 1.7rem;
+}
+h3 { margin: 1.6rem 0 .7rem; font-size: 1.28rem; }
+main p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.25rem; }
+li { padding-left: .25rem; margin: .35rem 0; }
+.Activities li::marker, .Talks li::marker { content: "– "; }
+.Talks h2 { margin-top: 1.4rem; font-size: 1.35rem; }
+ol li { margin-bottom: 1.3rem; }
+strong { font-weight: 600; }
+
+@media (max-width: 800px) {
+  .columns { grid-template-columns: 1fr; gap: 1.85rem; margin-top: 1.75rem; }
+  aside {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 1.2rem;
+    align-items: center;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 1.25rem;
+  }
+  aside img { width: clamp(76px, 23vw, 128px); height: auto; aspect-ratio: 1; }
+  aside h2 { margin: 0 0 .3rem; font-size: 1.45rem; }
+  aside p { margin: .25rem 0; }
+  .profiles, .emails {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem 1rem;
+    border: 0;
+    padding: 0;
+    margin-top: .8rem;
+  }
+  h1 { font-size: 2rem; }
+}
+@media (max-width: 680px) {
+  .bar { flex-direction: column; padding-top: .9rem; }
+  .name { font-size: 1.55rem; }
+  nav { width: 100%; justify-content: space-between; flex-wrap: wrap; gap: 0 .4rem; }
+  nav a { padding: .7rem 0; font-size: clamp(.85rem, 3.7vw, .97rem); }
+}
+@media (max-width: 380px) {
+  nav { display: grid; grid-template-columns: repeat(3, 1fr); justify-items: center; }
+  nav a { font-size: .94rem; padding: .4rem 0; }
+}
+@media (max-width: 600px) {
+  body { font-size: 1rem; }
+  aside { font-size: .88rem; column-gap: .85rem; }
+  .emails a { gap: .32rem; }
+  .profiles, .emails { column-gap: .75rem; }
+  main h2 { font-size: 1.5rem; }
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} · {{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="name" href="/">Sarah Nataj</a>
+      <nav aria-label="Main">
+        <a href="/" {% if page.title == "Home" %}aria-current="page"{% endif %}>Home</a>
+        <a href="/research/" {% if page.title == "Research" %}aria-current="page"{% endif %}>Research</a>
+        <a href="/teaching/" {% if page.title == "Teaching" %}aria-current="page"{% endif %}>Teaching</a>
+        <a href="/talks/" {% if page.title == "Talks" %}aria-current="page"{% endif %}>Talks</a>
+        <a href="/activities/" {% if page.title == "Activities" %}aria-current="page"{% endif %}>Activities</a>
+        <a href="/assets/Sarah-Nataj-CV.pdf" aria-label="CV (PDF)">CV
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <div class="wrap columns">
+    <aside aria-label="Profile">
+      <img src="/assets/sarah.jpg" width="184" height="184" alt="Sarah Nataj">
+      <div class="bio">
+        <h2>Sarah Nataj</h2>
+        <p>Postdoctoral Research Fellow<br>University of Southern Denmark</p>
+        <p class="location">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+          Odense, Denmark
+        </p>
+      </div>
+      <div class="emails">
+        <a href="mailto:rena@sdu.dk">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+          rena@sdu.dk
+        </a>
+        <a href="mailto:sarah.nataj@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+          sarah.nataj@gmail.com
+        </a>
+      </div>
+      <div class="profiles">
+        <a href="https://scholar.google.ca/citations?user=zrRyTsYAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://orcid.org/0000-0001-5657-4810">ORCID</a>
+        <a href="https://www.researchgate.net/profile/Sarah-Nataj">ResearchGate</a>
+        <a href="https://github.com/sarahnataj">GitHub</a>
+        <a href="https://www.linkedin.com/in/sarahnataj/">LinkedIn</a>
+      </div>
+    </aside>
+    <main id="main" class="{{ page.title }}">
+      {% if page.title == "Home" %}<h1 class="visually-hidden">{{ site.title }}</h1>{% endif %}
+      {{ content }}
+    </main>
+  </div>
+</body>
+</html>
