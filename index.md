@@ -3,7 +3,7 @@ layout: default
 title: Home
 ---
 
-I am a Postdoctoral Research Fellow at the [University of Southern Denmark](https://portal.findresearcher.sdu.dk/en/persons/roghayeh-sarah-ebrahim-nataj/) (SDU), working with Dr. Joe Alexandersen in the [Multiphysics Simulation, Optimisation and Experimentation (MSOE) group](https://www.sdu.dk/en/forskning/sdumechanicalengineering/researchareas/multiphysics-simulation-and-optimisation) on scalable space–time methods for topology optimization of transient heat conduction.
+I am a Postdoctoral Research Fellow at the [University of Southern Denmark](https://portal.findresearcher.sdu.dk/en/persons/roghayeh-sarah-ebrahim-nataj/) (SDU), working with Dr. Joe Alexandersen in the [Multiphysics Simulation, Optimisation and Experimentation (MSOE) group](https://sdu-multiphysics.github.io/) on scalable space–time methods for topology optimization of transient heat conduction.
 
 I received my Ph.D. in Mathematics from the University of Manitoba in 2019. Prior to joining SDU, I held postdoctoral positions at Simon Fraser University, the University of British Columbia, and the University of Waterloo.
 
