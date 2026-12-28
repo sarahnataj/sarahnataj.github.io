@@ -18,7 +18,7 @@
         <a href="/teaching/" {% if page.title == "Teaching" %}aria-current="page"{% endif %}>Teaching</a>
         <a href="/talks/" {% if page.title == "Talks" %}aria-current="page"{% endif %}>Talks</a>
         <a href="/activities/" {% if page.title == "Activities" %}aria-current="page"{% endif %}>Activities</a>
-        <a href="/assets/Sarah-Nataj-CV.pdf" aria-label="CV (PDF)">CV
+        <a href="/assets/Sarah-Nataj-CV.pdf?v={{ site.github.build_revision }}" aria-label="CV (PDF)">CV
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
         </a>
       </nav>
